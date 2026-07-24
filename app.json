@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ClearDay",
+    "slug": "clearday",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "clearday",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "web": { "bundler": "metro" },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#EAF2FF" } }
+  }
+}
